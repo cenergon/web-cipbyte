@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="26" viewBox="0 0 82 26">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        font-size: 22px;
+        font-family: Raleway-ExtraBold, Raleway;
+        font-weight: 800;
+      }
+    </style>
+  </defs>
+  <text id="ENVIAR" class="cls-1" transform="translate(41 21)"><tspan x="-40.392" y="0">ENVIAR</tspan></text>
+</svg>

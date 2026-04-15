@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1336" viewBox="0 0 1920 1336">
+  <defs>
+    <style>
+      .cls-1 {
+        clip-path: url(#clip-Team_1366_3);
+      }
+
+      .cls-2 {
+        fill: #fffaf6;
+      }
+
+      .cls-3 {
+        fill: none;
+      }
+
+      .cls-31, .cls-4 {
+        fill: #ff8200;
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-6 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-8 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-9 {
+        fill: url(#linear-gradient-5);
+      }
+
+      .cls-10 {
+        fill: url(#linear-gradient-6);
+      }
+
+      .cls-11 {
+        fill: url(#linear-gradient-7);
+      }
+
+      .cls-12 {
+        fill: url(#linear-gradient-8);
+      }
+
+      .cls-13 {
+        fill: url(#linear-gradient-9);
+      }
+
+      .cls-14 {
+        fill: url(#linear-gradient-10);
+      }
+
+      .cls-15, .cls-19 {
+        stroke: #707070;
+      }
+
+      .cls-15 {
+        fill: url(#linear-gradient-11);
+      }
+
+      .cls-16 {
+        fill: #f48520;
+      }
+
+      .cls-17, .cls-18, .cls-24, .cls-25, .cls-26, .cls-29 {
+        fill: #fff;
+      }
+
+      .cls-17 {
+        font-size: 17px;
+      }
+
+      .cls-17, .cls-18, .cls-21 {
+        font-family: Raleway;
+      }
+
+      .cls-17, .cls-22, .cls-24 {
+        font-weight: 700;
+      }
+
+      .cls-18, .cls-25, .cls-31 {
+        font-size: 12px;
+      }
+
+      .cls-19 {
+        fill: url(#linear-gradient-12);
+      }
+
+      .cls-20 {
+        font-size: 40px;
+        font-family: Raleway-ExtraBold, Raleway;
+        font-weight: 800;
+      }
+
+      .cls-21 {
+        font-size: 20px;
+      }
+
+      .cls-21, .cls-25 {
+        font-weight: 500;
+      }
+
+      .cls-23 {
+        fill: #242424;
+      }
+
+      .cls-24 {
+        font-size: 14px;
+        font-family: Raleway-Bold, Raleway;
+      }
+
+      .cls-25 {
+        font-family: Raleway-Medium, Raleway;
+      }
+
+      .cls-27 {
+        fill: url(#linear-gradient-13);
+      }
+
+      .cls-28 {
+        fill: url(#linear-gradient-15);
+      }
+
+      .cls-29 {
+        opacity: 0.5;
+      }
+
+      .cls-30 {
+        fill: url(#pattern);
+      }
+
+      .cls-31 {
+        font-family: Raleway-Light, Raleway;
+        font-weight: 300;
+      }
+
+      .cls-32 {
+        stroke: none;
+      }
+
+      .cls-33 {
+        filter: url(#Rectángulo_1215);
+      }
+
+      .cls-34 {
+        filter: url(#Rectángulo_1202);
+      }
+
+      .cls-35 {
+        filter: url(#Rectángulo_1201);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="0.146" y1="0.854" x2="0.854" y2="0.146" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#f58220"/>
+      <stop offset="0.61" stop-color="#f58220"/>
+      <stop offset="0.68" stop-color="#f58220"/>
+      <stop offset="0.79" stop-color="#f89b1a"/>
+      <stop offset="1" stop-color="#fdd10c"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="-0.699" y1="0.806" x2="1.699" y2="0.193" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-3" x1="0.158" y1="0.845" x2="0.948" y2="0.152" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-4" x1="-0.236" y1="0.816" x2="0.806" y2="0.058" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-5" x1="-0.138" y1="0.874" x2="0.713" y2="0.249" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-6" x1="-0.186" y1="0.772" x2="0.958" y2="-0.018" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-7" x1="-0.027" y1="0.79" x2="1.058" y2="0.25" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-8" x1="0.147" y1="0.863" x2="0.86" y2="0.14" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-9" x1="0.147" y1="0.853" x2="0.853" y2="0.147" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-10" x1="0.129" y1="0.781" x2="0.872" y2="0.164" xlink:href="#linear-gradient"/>
+    <linearGradient id="linear-gradient-11" x1="0.688" y1="0.442" x2="2.572" y2="1.844" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#352b21"/>
+      <stop offset="1" stop-color="#c7c7c7" stop-opacity="0.8"/>
+    </linearGradient>
+    <filter id="Rectángulo_1201" x="480" y="558" width="402" height="471" filterUnits="userSpaceOnUse">
+      <feOffset dx="5" dy="4" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feFlood flood-opacity="0.451"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-12" x1="0.688" y1="0.442" x2="2.061" y2="1.874" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#352b21"/>
+      <stop offset="1" stop-color="#dedede"/>
+    </linearGradient>
+    <filter id="Rectángulo_1202" x="1065" y="558" width="403" height="471" filterUnits="userSpaceOnUse">
+      <feOffset dx="5" dy="4" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="5" result="blur-2"/>
+      <feFlood flood-opacity="0.451"/>
+      <feComposite operator="in" in2="blur-2"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-13" x1="0.157" y1="0.856" x2="0.86" y2="0.122" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff8200"/>
+      <stop offset="1" stop-color="#fed107"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-15" x1="1.298" y1="-0.189" x2="0" y2="1.091" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fed107"/>
+      <stop offset="1" stop-color="#ff8200"/>
+    </linearGradient>
+    <filter id="Rectángulo_1215">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur-3"/>
+      <feFlood flood-opacity="0.651" result="color"/>
+      <feComposite operator="out" in="SourceGraphic" in2="blur-3"/>
+      <feComposite operator="in" in="color"/>
+      <feComposite operator="in" in2="SourceGraphic"/>
+    </filter>
+    <pattern id="pattern" preserveAspectRatio="none" width="100%" height="100%" viewBox="0 0 512 512">
+      <image width="512" height="512" xlink:href="Team%201366%20-%203-image.png"/>
+    </pattern>
+    <clipPath id="clip-Team_1366_3">
+      <rect width="1920" height="1336"/>
+    </clipPath>
+  </defs>
+  <g id="Team_1366_3" data-name="Team 1366 – 3" class="cls-1">
+    <rect class="cls-26" width="1920" height="1336"/>
+    <rect id="Rectángulo_1204" data-name="Rectángulo 1204" class="cls-2" width="1924" height="1332" transform="translate(-4 2)"/>
+    <g id="Layer_2" data-name="Layer 2" transform="translate(80.496 610.083)">
+      <g id="Layer_1" data-name="Layer 1">
+        <path id="Trazado_12" data-name="Trazado 12" d="M49.941,35.144a3.587,3.587,0,0,0-2.049-2.049,5.949,5.949,0,0,0-2.009-.371c-1.139-.053-1.48-.064-4.365-.064s-3.226,0-4.365.064a5.949,5.949,0,0,0-2.009.371,3.587,3.587,0,0,0-2.049,2.049,5.949,5.949,0,0,0-.371,2.009c-.053,1.139-.064,1.48-.064,4.365s0,3.226.064,4.365a5.949,5.949,0,0,0,.371,2.009,3.587,3.587,0,0,0,2.049,2.049,5.949,5.949,0,0,0,2.009.371c1.139.053,1.48.064,4.365.064s3.226,0,4.365-.064a5.949,5.949,0,0,0,2.009-.371,3.587,3.587,0,0,0,2.049-2.049,5.949,5.949,0,0,0,.371-2.009c.053-1.139.064-1.48.064-4.365s0-3.226-.064-4.365A5.949,5.949,0,0,0,49.941,35.144ZM41.518,47.066a5.548,5.548,0,1,1,5.548-5.548,5.548,5.548,0,0,1-5.548,5.548Zm5.769-10.02a1.3,1.3,0,1,1,1.3-1.3A1.3,1.3,0,0,1,47.287,37.046Z" transform="translate(-24.356 -24.356)"/>
+        <circle id="Elipse_2" data-name="Elipse 2" cx="3.603" cy="3.603" r="3.603" transform="translate(13.559 13.559)"/>
+        <path id="Trazado_13" data-name="Trazado 13" d="M17.162,0A17.162,17.162,0,1,0,34.324,17.162,17.162,17.162,0,0,0,17.162,0ZM27.9,21.611a7.882,7.882,0,0,1-.508,2.624,5.517,5.517,0,0,1-3.16,3.16,7.882,7.882,0,0,1-2.624.508c-1.152.053-1.525.066-4.454.066s-3.305,0-4.454-.066a7.882,7.882,0,0,1-2.624-.508A5.517,5.517,0,0,1,6.923,24.24a7.882,7.882,0,0,1-.508-2.624c-.046-1.152-.058-1.531-.058-4.454s.013-3.305.066-4.454a7.882,7.882,0,0,1,.508-2.624,5.517,5.517,0,0,1,3.153-3.16,7.882,7.882,0,0,1,2.624-.508c1.152-.053,1.525-.066,4.454-.066s3.305.013,4.454.066a7.882,7.882,0,0,1,2.624.508,5.517,5.517,0,0,1,3.16,3.16,7.882,7.882,0,0,1,.508,2.624c.053,1.152.066,1.525.066,4.454s-.008,3.3-.074,4.449Z"/>
+      </g>
+    </g>
+    <g id="Layer_2-2" data-name="Layer 2" transform="translate(136.177 610.083)">
+      <g id="Layer_1-2" data-name="Layer 1">
+        <path id="Trazado_14" data-name="Trazado 14" d="M17.162,0A17.162,17.162,0,1,0,34.324,17.162,17.162,17.162,0,0,0,17.162,0ZM11.5,26.538H7.836c-.2,0-.254-.048-.254-.254V13.234c0-.181.043-.254.234-.254h3.717c.236,0,.27.089.27.292V26.218C11.8,26.47,11.744,26.541,11.5,26.538Zm-1.8-15.41A2.438,2.438,0,1,1,12.135,8.68a2.438,2.438,0,0,1-2.441,2.448Zm17.9,15.13c0,.224-.061.28-.28.28q-1.831-.015-3.664,0c-.214,0-.254-.066-.254-.254q-.005-3.4-.005-6.781a6.143,6.143,0,0,0-.2-1.681,1.887,1.887,0,0,0-2.077-1.472,2.271,2.271,0,0,0-2.387,2.265,8.692,8.692,0,0,0-.064,1.06q0,3.287,0,6.58c0,.219-.053.285-.277.282q-1.846-.015-3.692,0c-.2,0-.254-.053-.254-.254V13.254c0-.216.071-.254.275-.254h3.5c.216,0,.272.066.254.27v1.559c.282-.315.508-.638.8-.91a4.4,4.4,0,0,1,3.173-1.251,7.307,7.307,0,0,1,1.993.254,3.9,3.9,0,0,1,2.769,2.911,12.2,12.2,0,0,1,.369,3.336C27.6,21.517,27.589,23.9,27.594,26.259Z"/>
+      </g>
+    </g>
+    <g id="menu_24px" transform="translate(1512 43)">
+      <rect id="Boundary" class="cls-3" width="28" height="28"/>
+      <path id="_Color" data-name=" ↳Color" class="cls-4" d="M22,12H0V10H22v2Zm0-5H0V5H22V7Zm0-5H0V0H22V2Z" transform="translate(3 16)"/>
+    </g>
+    <g id="Grupo_3" data-name="Grupo 3" transform="translate(378 -492.877)">
+      <g id="Layer_2-3" data-name="Layer 2" transform="translate(-28 527)">
+        <g id="Color-2" data-name="Color">
+          <circle id="Elipse_8" data-name="Elipse 8" class="cls-5" cx="3.613" cy="3.613" r="3.613" transform="translate(76.4 9.474)"/>
+          <path id="Trazado_198" data-name="Trazado 198" class="cls-6" d="M555.594,149.074v27.344a.748.748,0,0,1-.808.666h-5.709a.74.74,0,0,1-.8-.666V149.074c0-.318.354-.577.8-.584h5.711C555.233,148.49,555.594,148.756,555.594,149.074Z" transform="translate(-471.915 -127.808)"/>
+          <path id="Trazado_199" data-name="Trazado 199" class="cls-7" d="M301.913,103.976l-.01-.008-4.717-2.715a.808.808,0,0,0-1.1.3,8.175,8.175,0,0,1-1.4,1.968,10.267,10.267,0,0,1-2.368,1.827,10.416,10.416,0,0,1-2.7,1.036,12.174,12.174,0,0,1-2.727.327,9.832,9.832,0,0,1-4.609-1.092,11.6,11.6,0,0,1-3.6-2.89,13.11,13.11,0,0,1-2.318-4.178,15.025,15.025,0,0,1-.819-4.938A15.713,15.713,0,0,1,276.251,89a13.1,13.1,0,0,1,2.1-4.145,10.864,10.864,0,0,1,3.49-2.968,10.149,10.149,0,0,1,4.936-1.145,12.478,12.478,0,0,1,2.669.3,10.54,10.54,0,0,1,2.618.955,9.325,9.325,0,0,1,3.761,3.678s.007,0,.01.013a.811.811,0,0,0,1.079.38h.018l4.464-3.077a.8.8,0,0,0,.306-1.066,15.089,15.089,0,0,0-5.465-5.49A17.613,17.613,0,0,0,287,74.09a18.571,18.571,0,0,0-8.078,1.691,18.79,18.79,0,0,0-9.736,10.609,19.778,19.778,0,0,0,.11,14.29,21.1,21.1,0,0,0,3.873,6.382,19.7,19.7,0,0,0,5.918,4.554,16.482,16.482,0,0,0,7.582,1.745,20.2,20.2,0,0,0,4.8-.6,19.777,19.777,0,0,0,4.609-1.745,17.06,17.06,0,0,0,3.875-2.809,11.648,11.648,0,0,0,2.358-3.251A.808.808,0,0,0,301.913,103.976Z" transform="translate(-230.587 -63.771)"/>
+          <path id="Trazado_200" data-name="Trazado 200" class="cls-8" d="M676.781,154.02A14.765,14.765,0,0,0,674,149.329a13.258,13.258,0,0,0-4.227-3.164A12.244,12.244,0,0,0,664.426,145a11.382,11.382,0,0,0-5.783,1.446,11.664,11.664,0,0,0-4.089,3.951v-4.1a.809.809,0,0,0-.809-.809h-4.793a.808.808,0,0,0-.781.781v38.613a.808.808,0,0,0,.808.8h5.69a.809.809,0,0,0,.808-.809V169.049a10.674,10.674,0,0,0,3.928,4.063,11.257,11.257,0,0,0,5.892,1.5,11.06,11.06,0,0,0,5.014-1.145,12.085,12.085,0,0,0,3.956-3.164,14.925,14.925,0,0,0,2.591-4.745,18,18,0,0,0,.928-5.836,16.181,16.181,0,0,0-1-5.7Zm-7.01,8.972a8.944,8.944,0,0,1-1.532,2.786,7.343,7.343,0,0,1-2.368,1.908,6.565,6.565,0,0,1-3.028.71,6.856,6.856,0,0,1-4.364-1.61,9.721,9.721,0,0,1-3-4.063v-6.713a6.354,6.354,0,0,1,1.114-1.908,8.783,8.783,0,0,1,1.663-1.532,7.519,7.519,0,0,1,2.018-1.008,6.856,6.856,0,0,1,2.128-.355,7.521,7.521,0,0,1,3.137.655,7.757,7.757,0,0,1,2.507,1.8,8.367,8.367,0,0,1,1.671,2.7,9.243,9.243,0,0,1,.6,3.355A10.005,10.005,0,0,1,669.771,162.993Z" transform="translate(-557.892 -124.801)"/>
+          <path id="Trazado_201" data-name="Trazado 201" class="cls-9" d="M925.188,87.739a14.553,14.553,0,0,0-2.564-4.745,12.759,12.759,0,0,0-3.954-3.219,10.775,10.775,0,0,0-5.073-1.2,11.33,11.33,0,0,0-5.809,1.446,11.021,11.021,0,0,0-4.01,4.064V68.638h0a.808.808,0,0,0-.794-.808h-5.726a.808.808,0,0,0-.788.806h0v38.2a.809.809,0,0,0,.809.808h4.769a.809.809,0,0,0,.8-.808v-4.155a10.76,10.76,0,0,0,4.039,4.039,11.5,11.5,0,0,0,5.836,1.472,12.367,12.367,0,0,0,5.293-1.145,13.2,13.2,0,0,0,4.255-3.137,14.557,14.557,0,0,0,2.809-4.665,16.264,16.264,0,0,0,1.008-5.782,18.158,18.158,0,0,0-.9-5.73Zm-7.145,9.053a8.284,8.284,0,0,1-1.61,2.678,7.7,7.7,0,0,1-2.507,1.827,7.553,7.553,0,0,1-3.219.682,6.842,6.842,0,0,1-2.127-.355,7.929,7.929,0,0,1-2.018-.982,8.089,8.089,0,0,1-1.662-1.5,6.186,6.186,0,0,1-1.114-1.964V90.357A10.7,10.7,0,0,1,906.76,86.4a6.686,6.686,0,0,1,4.39-1.609,6.419,6.419,0,0,1,3,.709,7.79,7.79,0,0,1,2.368,1.91,8.656,8.656,0,0,1,1.554,2.786,10.147,10.147,0,0,1,.546,3.327,9.279,9.279,0,0,1-.577,3.269Z" transform="translate(-771.609 -58.383)"/>
+          <path id="Trazado_202" data-name="Trazado 202" class="cls-10" d="M1147.291,149.286c.148-.418-.405-.819-.851-.819h-4.9a.949.949,0,0,0-1.01.574h0l-6.694,21.678-7.521-21.609a.907.907,0,0,0-.94-.646h-5.62a.808.808,0,0,0-.808.808,1.518,1.518,0,0,0,.031.238l10.876,27.533q-.545,1.8-1.036,3a9.474,9.474,0,0,1-.975,1.882,2.815,2.815,0,0,1-1.092.954,3.135,3.135,0,0,1-1.309.279,9.847,9.847,0,0,1-1.472-.139c-.318-.05-.642-.116-.975-.192h-.011c-.436-.091-.816.38-.818.827v4.44h0a.959.959,0,0,0,.549,1,11.012,11.012,0,0,0,1.333.3,11.874,11.874,0,0,0,1.773.139,9.966,9.966,0,0,0,6.218-1.91,10.241,10.241,0,0,0,3.546-4.908L1147.3,149.29S1147.288,149.291,1147.291,149.286Z" transform="translate(-963.101 -127.782)"/>
+          <path id="Trazado_203" data-name="Trazado 203" class="cls-11" d="M1356.518,118.572a.86.86,0,0,0,.442-1.059h0l-1.064-4.178v-.008a.809.809,0,0,0-1-.49c-.278.106-.595.219-.944.341a6.717,6.717,0,0,1-2.237.382,3.018,3.018,0,0,1-1.936-.627,2.6,2.6,0,0,1-.791-2.155V96.812h5.193a.808.808,0,0,0,.808-.805V92a.808.808,0,0,0-.8-.808h-5.2V82.726a.808.808,0,0,0-.788-.806h-5.73a.808.808,0,0,0-.788.8v8.474h-2.975a.806.806,0,0,0-.787.806h0v4.013a.808.808,0,0,0,.806.8h2.957V113.23a7.891,7.891,0,0,0,.6,3.245,5.981,5.981,0,0,0,1.61,2.183,6.269,6.269,0,0,0,2.346,1.227,10.41,10.41,0,0,0,2.864.382,15.137,15.137,0,0,0,4.472-.655c1.114-.345,2.1-.7,2.949-1.035Z" transform="translate(-1151.573 -70.51)"/>
+          <path id="Trazado_204" data-name="Trazado 204" class="cls-12" d="M1514.461,154.106a13.723,13.723,0,0,0-2.946-4.691,14.385,14.385,0,0,0-4.691-3.219,15.532,15.532,0,0,0-6.24-1.2,15.918,15.918,0,0,0-6.3,1.2,14.333,14.333,0,0,0-4.773,3.245,14.071,14.071,0,0,0-3.007,4.747,15.925,15.925,0,0,0-1.036,5.755,15.053,15.053,0,0,0,1.064,5.619,14.028,14.028,0,0,0,7.773,7.882,15.88,15.88,0,0,0,6.219,1.173,15.637,15.637,0,0,0,8.264-2.1,13,13,0,0,0,4.673-4.678c.189-.377-.185-.852-.6-.975l-4.563-1.27h-.007a.879.879,0,0,0-1.059.457c0,.007-.011.008-.015.014a5.9,5.9,0,0,1-2.3,2.132,8.415,8.415,0,0,1-4.118,1.064,7.7,7.7,0,0,1-2.727-.49,7.356,7.356,0,0,1-4.039-3.655,8.485,8.485,0,0,1-.818-3h21.346a.813.813,0,0,0,.851-.715c.011-.123.024-.24.031-.377.017-.436.027-.89.027-1.364A15.621,15.621,0,0,0,1514.461,154.106Zm-21.356,3.272a7.881,7.881,0,0,1,.737-2.89,7.493,7.493,0,0,1,1.609-2.237,7.231,7.231,0,0,1,2.265-1.446,7.648,7.648,0,0,1,7.854,1.419,7.579,7.579,0,0,1,2.368,5.153Z" transform="translate(-1278.57 -124.804)"/>
+          <path id="Trazado_205" data-name="Trazado 205" class="cls-13" d="M11.205,0A11.205,11.205,0,1,0,22.41,11.205,11.205,11.205,0,0,0,11.205,0ZM8.193,12.549A1.671,1.671,0,0,1,7.127,13.6a1.494,1.494,0,0,1-.442.065,1.773,1.773,0,0,1-1.032-.354A2.609,2.609,0,0,1,4.7,11.943,2.1,2.1,0,0,1,5.8,9.218a1.671,1.671,0,0,1,1.474.288,2.729,2.729,0,0,1,.919,3.043Zm9.592-.82h0a2.193,2.193,0,0,1-1.95,1.961,1.449,1.449,0,0,1-.256-.022,1.671,1.671,0,0,1-1.185-.921,2.613,2.613,0,0,1-.227-1.655,2.107,2.107,0,0,1,2.206-1.94A2.1,2.1,0,0,1,17.785,11.729Z"/>
+          <path id="Trazado_206" data-name="Trazado 206" class="cls-14" d="M18.6,164.407l-.011.017c-.769-2-4.992-3.524-7.077-3.524s-6.294,1.532-7.089,3.535l-.014-.024L.36,179.009s2.267.15,4.217-5.667a15.574,15.574,0,0,0,.786-3.713c1.6,6.624,4.623,18.134,6.268,18.134s4.493-11.319,6.036-17.967a15.624,15.624,0,0,0,.769,3.542c1.95,5.823,4.215,5.669,4.215,5.669Z" transform="translate(-0.31 -138.49)"/>
+        </g>
+      </g>
+    </g>
+    <g class="cls-35" transform="matrix(1, 0, 0, 1, 0, 0)">
+      <g id="Rectángulo_1201-2" data-name="Rectángulo 1201" class="cls-15" transform="translate(490 569)">
+        <rect class="cls-32" width="372" height="441" rx="43"/>
+        <rect class="cls-3" x="0.5" y="0.5" width="371" height="440" rx="42.5"/>
+      </g>
+    </g>
+    <circle id="Elipse_32" data-name="Elipse 32" class="cls-2" cx="124.593" cy="124.593" r="124.593" transform="translate(551.406 597.215)"/>
+    <path id="Unión_7" data-name="Unión 7" class="cls-16" d="M0,124.593V109.021C0,91.886,28.033,77.869,62.3,77.869s62.3,14.017,62.3,31.152v15.572ZM31.145,31.152A31.148,31.148,0,1,1,62.3,62.3,31.151,31.151,0,0,1,31.145,31.152Z" transform="translate(613.702 659.511)"/>
+    <text id="JUAN_CARLOS_RAMOS" data-name="JUAN CARLOS RAMOS" class="cls-17" transform="translate(671.664 885.54)"><tspan x="-90.466" y="0">JUAN CARLOS RAMOS</tspan></text>
+    <text id="CO-FOUNDER_CEO" data-name="CO-FOUNDER &amp; CEO" class="cls-18" transform="translate(673.593 917.918)"><tspan x="-59.34" y="0">CO-FOUNDER &amp; CEO</tspan></text>
+    <text id="Ing._en_Sistemas" data-name="Ing. en Sistemas" class="cls-18" transform="translate(673.593 949.296)"><tspan x="-44.916" y="0">Ing. en Sistemas</tspan></text>
+    <g class="cls-34" transform="matrix(1, 0, 0, 1, 0, 0)">
+      <g id="Rectángulo_1202-2" data-name="Rectángulo 1202" class="cls-19" transform="translate(1075 569)">
+        <rect class="cls-32" width="373" height="441" rx="43"/>
+        <rect class="cls-3" x="0.5" y="0.5" width="372" height="440" rx="42.5"/>
+      </g>
+    </g>
+    <circle id="Elipse_32-2" data-name="Elipse 32" class="cls-2" cx="124.863" cy="124.863" r="124.863" transform="translate(1136.54 596.321)"/>
+    <path id="Unión_7-2" data-name="Unión 7" class="cls-16" d="M0,124.863V109.257C0,92.085,28.094,78.038,62.432,78.038s62.432,14.047,62.432,31.219v15.606ZM31.212,31.219A31.216,31.216,0,1,1,62.432,62.432,31.219,31.219,0,0,1,31.212,31.219Z" transform="translate(1198.972 658.752)"/>
+    <text id="ADRIAN_TORRES" data-name="ADRIAN TORRES" class="cls-17" transform="translate(1257.944 885.236)"><tspan x="-67.048" y="0">ADRIAN TORRES</tspan></text>
+    <text id="CO-FOUNDER_CTO" data-name="CO-FOUNDER &amp; CTO" class="cls-18" transform="translate(1258.863 917.695)"><tspan x="-59.268" y="0">CO-FOUNDER &amp; CTO</tspan></text>
+    <text id="Ing._en_sistemas-2" data-name="Ing. en sistemas" class="cls-18" transform="translate(1258.863 949.073)"><tspan x="-44.172" y="0">Ing. en sistemas</tspan></text>
+    <text id="EQUIPO" class="cls-20" transform="translate(885 190)"><tspan x="0" y="0">EQUIPO</tspan></text>
+    <g id="Large_Body" data-name="Large Body" transform="translate(448 -553.694)">
+      <text id="Trabajamos_de_un_modo_colaborativo_aplicando_mejora_continua_y_actualizando_procesos_técnicas_y_tecnologías_en_el_mundo_de_la_programación_y_el_desarrollo._Avanzamos_buscando_nuevos_desafíos_conscientes_de_la_importancia_que_tiene_el_resguardo_de_informac" data-name="Trabajamos de un modo colaborativo aplicando mejora continua y actualizando procesos, técnicas y tecnologías en el mundo de la programación y el desarrollo. Avanzamos buscando nuevos desafíos conscientes de la importancia que tiene el resguardo de informac" class="cls-21" transform="translate(24 823)"><tspan x="19.985" y="19">Trabajamos de un modo colaborativo aplicando mejora continua y actualizando procesos, técnicas y </tspan><tspan x="25.235" y="49">tecnologías en el mundo de la programación y el desarrollo. Avanzamos buscando nuevos desafíos </tspan><tspan x="65.705" y="79">conscientes de la importancia que tiene el resguardo de información y el manejo de datos. </tspan><tspan x="52.045" y="109" xml:space="preserve">Somos apasionados de lo que hacemos y nos gusta compartir  nuestro conocimiento, por eso </tspan><tspan x="41.635" y="139">ofrecemos capacitaciones y en ocasiones nos involucramos con equipos de trabajo en curso en </tspan><tspan x="309.635" y="169">diferentes empresas y organizaciones. </tspan><tspan x="88.595" y="199">Programadores empedernidos, nos gusta caracterizarnos como </tspan><tspan class="cls-22" y="199">artistas de lo binario.</tspan></text>
+    </g>
+    <g id="Grupo_295" data-name="Grupo 295" transform="translate(4 -1411)">
+      <g id="Grupo_291" data-name="Grupo 291" transform="translate(-1 -595)">
+        <rect id="Base" class="cls-23" width="1920" height="219" transform="translate(0 3128)"/>
+        <g id="Grupo_282" data-name="Grupo 282" transform="translate(93 -760)">
+          <g id="Grupo_278" data-name="Grupo 278">
+            <text id="SERVICIOS" class="cls-24" transform="translate(1030 3935)"><tspan x="0" y="0">SERVICIOS</tspan></text>
+            <text id="Desarrollo_de_data_warehouse_y_bi_Consultoría_Auditoría_de_software_Desarrollo_de_software_a_medida_Diseño_de_interfaz_y_experiencia_de_usuario_Plataformas" data-name="Desarrollo de data warehouse y bi
+Consultoría
+Auditoría de software
+Desarrollo de software a medida
+Diseño de interfaz y experiencia 
+de usuario
+Plataformas" class="cls-25" transform="translate(1133 3933)"><tspan x="0" y="0">Desarrollo de data warehouse y bi</tspan><tspan x="0" y="20">Consultoría</tspan><tspan x="0" y="40">Auditoría de software</tspan><tspan x="0" y="60">Desarrollo de software a medida</tspan><tspan x="0" y="80">Diseño de interfaz y experiencia </tspan><tspan x="0" y="100">de usuario</tspan><tspan x="0" y="120">Plataformas</tspan></text>
+          </g>
+          <g id="Grupo_276" data-name="Grupo 276" transform="translate(30)">
+            <text id="PRODUCTOS" class="cls-24" transform="translate(642 3935)"><tspan x="0" y="0">PRODUCTOS</tspan></text>
+            <text id="Plataforma_internacional_de_gestión_de_ofertas_laborales_Plataforma_internacional_educativa_Plataforma_administrativa_y_gestión_de_socios_Aplicaciones_Ios_y_Android_" data-name="Plataforma internacional
+de gestión de ofertas laborales
+Plataforma internacional educativa
+Plataforma administrativa y
+gestión de socios
+Aplicaciones Ios y Android
+" class="cls-25" transform="translate(742 3933)"><tspan x="0" y="0">Plataforma internacional</tspan><tspan x="0" y="20">de gestión de ofertas laborales</tspan><tspan x="0" y="40">Plataforma internacional educativa</tspan><tspan x="0" y="60">Plataforma administrativa y</tspan><tspan x="0" y="80">gestión de socios</tspan><tspan x="0" y="100">Aplicaciones Ios y Android</tspan><tspan x="0" y="120"></tspan></text>
+          </g>
+          <g id="Grupo_277" data-name="Grupo 277">
+            <text id="CONTACTO" class="cls-24" transform="translate(403 3935)"><tspan x="0" y="0">CONTACTO</tspan></text>
+            <text id="_549_294_466-7389_hola_cipbyte.io_Bariloche_Córdoba" data-name="549 294 466-7389
+hola@cipbyte.io
+Bariloche / Córdoba" class="cls-25" transform="translate(493 3933)"><tspan x="0" y="0">549 294 466-7389</tspan><tspan x="0" y="20">hola@cipbyte.io</tspan><tspan x="0" y="40">Bariloche / Córdoba</tspan></text>
+            <g id="Layer_2-4" data-name="Layer 2" transform="translate(493 4005.677)">
+              <g id="Layer_1-3" data-name="Layer 1">
+                <path id="Trazado_12-2" data-name="Trazado 12" class="cls-26" d="M49.941,35.144a3.587,3.587,0,0,0-2.049-2.049,5.949,5.949,0,0,0-2.009-.371c-1.139-.053-1.48-.064-4.365-.064s-3.226,0-4.365.064a5.949,5.949,0,0,0-2.009.371,3.587,3.587,0,0,0-2.049,2.049,5.949,5.949,0,0,0-.371,2.009c-.053,1.139-.064,1.48-.064,4.365s0,3.226.064,4.365a5.949,5.949,0,0,0,.371,2.009,3.587,3.587,0,0,0,2.049,2.049,5.949,5.949,0,0,0,2.009.371c1.139.053,1.48.064,4.365.064s3.226,0,4.365-.064a5.949,5.949,0,0,0,2.009-.371,3.587,3.587,0,0,0,2.049-2.049,5.949,5.949,0,0,0,.371-2.009c.053-1.139.064-1.48.064-4.365s0-3.226-.064-4.365A5.949,5.949,0,0,0,49.941,35.144ZM41.518,47.066a5.548,5.548,0,1,1,5.548-5.548,5.548,5.548,0,0,1-5.548,5.548Zm5.769-10.02a1.3,1.3,0,1,1,1.3-1.3A1.3,1.3,0,0,1,47.287,37.046Z" transform="translate(-24.356 -24.356)"/>
+                <circle id="Elipse_2-2" data-name="Elipse 2" class="cls-26" cx="3.603" cy="3.603" r="3.603" transform="translate(13.559 13.559)"/>
+                <path id="Trazado_13-2" data-name="Trazado 13" class="cls-26" d="M17.162,0A17.162,17.162,0,1,0,34.324,17.162,17.162,17.162,0,0,0,17.162,0ZM27.9,21.611a7.882,7.882,0,0,1-.508,2.624,5.517,5.517,0,0,1-3.16,3.16,7.882,7.882,0,0,1-2.624.508c-1.152.053-1.525.066-4.454.066s-3.305,0-4.454-.066a7.882,7.882,0,0,1-2.624-.508A5.517,5.517,0,0,1,6.923,24.24a7.882,7.882,0,0,1-.508-2.624c-.046-1.152-.058-1.531-.058-4.454s.013-3.305.066-4.454a7.882,7.882,0,0,1,.508-2.624,5.517,5.517,0,0,1,3.153-3.16,7.882,7.882,0,0,1,2.624-.508c1.152-.053,1.525-.066,4.454-.066s3.305.013,4.454.066a7.882,7.882,0,0,1,2.624.508,5.517,5.517,0,0,1,3.16,3.16,7.882,7.882,0,0,1,.508,2.624c.053,1.152.066,1.525.066,4.454s-.008,3.3-.074,4.449Z"/>
+              </g>
+            </g>
+            <g id="Layer_2-5" data-name="Layer 2" transform="translate(548.68 4005.677)">
+              <g id="Layer_1-4" data-name="Layer 1">
+                <path id="Trazado_14-2" data-name="Trazado 14" class="cls-26" d="M17.162,0A17.162,17.162,0,1,0,34.324,17.162,17.162,17.162,0,0,0,17.162,0ZM11.5,26.538H7.836c-.2,0-.254-.048-.254-.254V13.234c0-.181.043-.254.234-.254h3.717c.236,0,.27.089.27.292V26.218C11.8,26.47,11.744,26.541,11.5,26.538Zm-1.8-15.41A2.438,2.438,0,1,1,12.135,8.68a2.438,2.438,0,0,1-2.441,2.448Zm17.9,15.13c0,.224-.061.28-.28.28q-1.831-.015-3.664,0c-.214,0-.254-.066-.254-.254q-.005-3.4-.005-6.781a6.143,6.143,0,0,0-.2-1.681,1.887,1.887,0,0,0-2.077-1.472,2.271,2.271,0,0,0-2.387,2.265,8.692,8.692,0,0,0-.064,1.06q0,3.287,0,6.58c0,.219-.053.285-.277.282q-1.846-.015-3.692,0c-.2,0-.254-.053-.254-.254V13.254c0-.216.071-.254.275-.254h3.5c.216,0,.272.066.254.27v1.559c.282-.315.508-.638.8-.91a4.4,4.4,0,0,1,3.173-1.251,7.307,7.307,0,0,1,1.993.254,3.9,3.9,0,0,1,2.769,2.911,12.2,12.2,0,0,1,.369,3.336C27.6,21.517,27.589,23.9,27.594,26.259Z"/>
+              </g>
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="Layer_2-6" data-name="Layer 2" transform="translate(626.601 969.846)">
+      <g id="Layer_1-5" data-name="Layer 1">
+        <path id="Trazado_14-3" data-name="Trazado 14" class="cls-27" d="M15.759,0A15.759,15.759,0,1,0,31.517,15.759,15.759,15.759,0,0,0,15.759,0Zm-5.2,24.369H7.2c-.18,0-.233-.044-.233-.233V12.152c0-.166.04-.233.215-.233H10.59c.217,0,.247.082.247.268V24.075C10.84,24.306,10.784,24.371,10.557,24.369ZM8.9,10.219A2.239,2.239,0,1,1,11.143,7.97,2.239,2.239,0,0,1,8.9,10.219ZM25.338,24.112c0,.205-.056.257-.257.257q-1.681-.014-3.364,0c-.2,0-.233-.061-.233-.233q0-3.124,0-6.226a5.641,5.641,0,0,0-.18-1.543,1.733,1.733,0,0,0-1.907-1.352,2.085,2.085,0,0,0-2.192,2.08,7.981,7.981,0,0,0-.058.974q0,3.019,0,6.042c0,.2-.049.261-.254.259q-1.695-.014-3.39,0c-.18,0-.233-.049-.233-.233V12.17c0-.2.065-.233.252-.233h3.217c.2,0,.25.061.233.247v1.431c.259-.289.467-.586.738-.836a4.039,4.039,0,0,1,2.914-1.149,6.71,6.71,0,0,1,1.83.233,3.578,3.578,0,0,1,2.542,2.673,11.206,11.206,0,0,1,.339,3.063C25.345,19.758,25.333,21.946,25.338,24.112Z"/>
+      </g>
+    </g>
+    <g id="Layer_2-7" data-name="Layer 2" transform="translate(1212.005 969.846)">
+      <g id="Layer_1-6" data-name="Layer 1">
+        <path id="Trazado_14-4" data-name="Trazado 14" class="cls-27" d="M15.759,0A15.759,15.759,0,1,0,31.517,15.759,15.759,15.759,0,0,0,15.759,0Zm-5.2,24.369H7.2c-.18,0-.233-.044-.233-.233V12.152c0-.166.04-.233.215-.233H10.59c.217,0,.247.082.247.268V24.075C10.84,24.306,10.784,24.371,10.557,24.369ZM8.9,10.219A2.239,2.239,0,1,1,11.143,7.97,2.239,2.239,0,0,1,8.9,10.219ZM25.338,24.112c0,.205-.056.257-.257.257q-1.681-.014-3.364,0c-.2,0-.233-.061-.233-.233q0-3.124,0-6.226a5.641,5.641,0,0,0-.18-1.543,1.733,1.733,0,0,0-1.907-1.352,2.085,2.085,0,0,0-2.192,2.08,7.981,7.981,0,0,0-.058.974q0,3.019,0,6.042c0,.2-.049.261-.254.259q-1.695-.014-3.39,0c-.18,0-.233-.049-.233-.233V12.17c0-.2.065-.233.252-.233h3.217c.2,0,.25.061.233.247v1.431c.259-.289.467-.586.738-.836a4.039,4.039,0,0,1,2.914-1.149,6.71,6.71,0,0,1,1.83.233,3.578,3.578,0,0,1,2.542,2.673,11.206,11.206,0,0,1,.339,3.063C25.345,19.758,25.333,21.946,25.338,24.112Z"/>
+      </g>
+    </g>
+    <g id="Layer_2-8" data-name="Layer 2" transform="translate(693.88 969.846)">
+      <g id="Layer_1-7" data-name="Layer 1">
+        <path id="Trazado_12-3" data-name="Trazado 12" class="cls-28" d="M48.528,34.941a3.294,3.294,0,0,0-1.882-1.882,5.463,5.463,0,0,0-1.844-.341c-1.046-.049-1.359-.058-4.009-.058s-2.963,0-4.009.058a5.463,5.463,0,0,0-1.844.341,3.294,3.294,0,0,0-1.882,1.882,5.463,5.463,0,0,0-.341,1.844c-.049,1.046-.058,1.359-.058,4.009s0,2.963.058,4.009a5.463,5.463,0,0,0,.341,1.844,3.294,3.294,0,0,0,1.882,1.882,5.463,5.463,0,0,0,1.844.341c1.046.049,1.359.058,4.009.058s2.963,0,4.009-.058a5.463,5.463,0,0,0,1.844-.341,3.294,3.294,0,0,0,1.882-1.882,5.463,5.463,0,0,0,.341-1.844c.049-1.046.058-1.359.058-4.009s0-2.963-.058-4.009A5.463,5.463,0,0,0,48.528,34.941ZM40.794,45.888a5.094,5.094,0,1,1,5.094-5.094,5.094,5.094,0,0,1-5.094,5.094Zm5.3-9.2A1.191,1.191,0,1,1,47.282,35.5,1.191,1.191,0,0,1,46.091,36.687Z" transform="translate(-25.035 -25.035)"/>
+        <ellipse id="Elipse_2-3" data-name="Elipse 2" class="cls-28" cx="3.308" cy="3.308" rx="3.308" ry="3.308" transform="translate(12.451 12.451)"/>
+        <path id="Trazado_13-3" data-name="Trazado 13" class="cls-28" d="M15.759,0A15.759,15.759,0,1,0,31.517,15.759,15.759,15.759,0,0,0,15.759,0ZM25.62,19.844a7.237,7.237,0,0,1-.467,2.409,5.066,5.066,0,0,1-2.9,2.9,7.237,7.237,0,0,1-2.409.467c-1.058.049-1.4.061-4.09.061s-3.035,0-4.09-.061a7.237,7.237,0,0,1-2.409-.467,5.066,5.066,0,0,1-2.895-2.9,7.237,7.237,0,0,1-.467-2.409c-.042-1.058-.054-1.405-.054-4.09s.012-3.035.061-4.09a7.237,7.237,0,0,1,.467-2.409,5.066,5.066,0,0,1,2.895-2.9,7.237,7.237,0,0,1,2.409-.467c1.058-.049,1.4-.061,4.09-.061s3.035.012,4.09.061a7.237,7.237,0,0,1,2.409.467,5.066,5.066,0,0,1,2.9,2.9,7.237,7.237,0,0,1,.467,2.409c.049,1.058.061,1.4.061,4.09s-.007,3.033-.068,4.086Z"/>
+      </g>
+    </g>
+    <g id="Layer_2-9" data-name="Layer 2" transform="translate(1279.283 969.846)">
+      <g id="Layer_1-8" data-name="Layer 1">
+        <path id="Trazado_12-4" data-name="Trazado 12" class="cls-28" d="M48.528,34.941a3.294,3.294,0,0,0-1.882-1.882,5.463,5.463,0,0,0-1.844-.341c-1.046-.049-1.359-.058-4.009-.058s-2.963,0-4.009.058a5.463,5.463,0,0,0-1.844.341,3.294,3.294,0,0,0-1.882,1.882,5.463,5.463,0,0,0-.341,1.844c-.049,1.046-.058,1.359-.058,4.009s0,2.963.058,4.009a5.463,5.463,0,0,0,.341,1.844,3.294,3.294,0,0,0,1.882,1.882,5.463,5.463,0,0,0,1.844.341c1.046.049,1.359.058,4.009.058s2.963,0,4.009-.058a5.463,5.463,0,0,0,1.844-.341,3.294,3.294,0,0,0,1.882-1.882,5.463,5.463,0,0,0,.341-1.844c.049-1.046.058-1.359.058-4.009s0-2.963-.058-4.009A5.463,5.463,0,0,0,48.528,34.941ZM40.794,45.888a5.094,5.094,0,1,1,5.094-5.094,5.094,5.094,0,0,1-5.094,5.094Zm5.3-9.2A1.191,1.191,0,1,1,47.282,35.5,1.191,1.191,0,0,1,46.091,36.687Z" transform="translate(-25.035 -25.035)"/>
+        <ellipse id="Elipse_2-4" data-name="Elipse 2" class="cls-28" cx="3.308" cy="3.308" rx="3.308" ry="3.308" transform="translate(12.451 12.451)"/>
+        <path id="Trazado_13-4" data-name="Trazado 13" class="cls-28" d="M15.759,0A15.759,15.759,0,1,0,31.517,15.759,15.759,15.759,0,0,0,15.759,0ZM25.62,19.844a7.237,7.237,0,0,1-.467,2.409,5.066,5.066,0,0,1-2.9,2.9,7.237,7.237,0,0,1-2.409.467c-1.058.049-1.4.061-4.09.061s-3.035,0-4.09-.061a7.237,7.237,0,0,1-2.409-.467,5.066,5.066,0,0,1-2.895-2.9,7.237,7.237,0,0,1-.467-2.409c-.042-1.058-.054-1.405-.054-4.09s.012-3.035.061-4.09a7.237,7.237,0,0,1,.467-2.409,5.066,5.066,0,0,1,2.895-2.9,7.237,7.237,0,0,1,2.409-.467c1.058-.049,1.4-.061,4.09-.061s3.035.012,4.09.061a7.237,7.237,0,0,1,2.409.467,5.066,5.066,0,0,1,2.9,2.9,7.237,7.237,0,0,1,.467,2.409c.049,1.058.061,1.4.061,4.09s-.007,3.033-.068,4.086Z"/>
+      </g>
+    </g>
+    <g class="cls-33" transform="matrix(1, 0, 0, 1, 0, 0)">
+      <rect id="Rectángulo_1215-2" data-name="Rectángulo 1215" class="cls-29" width="1070" height="299" rx="38" transform="translate(425 233)"/>
+    </g>
+    <g id="Grupo_304" data-name="Grupo 304" transform="translate(73)">
+      <rect id="argentina" class="cls-30" width="25" height="25" rx="10" transform="translate(1378 48)"/>
+      <image id="reino-unido" width="25" height="25" transform="translate(1315 48)" xlink:href="Team%201366%20-%203-image2.png"/>
+      <text id="En" class="cls-31" transform="translate(1302 65)"><tspan x="-14.184" y="0">En</tspan></text>
+      <text id="Es" class="cls-31" transform="translate(1368 65)"><tspan x="-13.056" y="0">Es</tspan></text>
+    </g>
+  </g>
+</svg>
